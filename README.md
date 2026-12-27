@@ -1,12 +1,28 @@
-# Social Media Downloader
-
-A lightweight Chrome extension that lets you download the Instagram and TikTok content you've **recently viewed** — stories, posts, reels, albums and videos — with one click.
-
 <p align="center">
-  <img src="docs/screenshot.png" width="360" alt="Social Media Downloader popup">
+  <img src="icons/128.png" width="112" alt="Social Media Downloader logo">
 </p>
 
-**English** · [Türkçe](#türkçe)
+<h1 align="center">Social Media Downloader</h1>
+
+<p align="center">
+  Save the Instagram and TikTok content you've recently viewed, with one click.<br>
+  Stories, posts, reels, albums and videos, straight from a small popup.
+</p>
+
+<p align="center">
+  <a href="../../releases/latest"><img src="https://img.shields.io/github/v/release/yavuzmeteafsar/social-media-downloader?label=release&color=444c56" alt="Latest release"></a>
+  <img src="https://img.shields.io/badge/Chrome-Manifest%20V3-444c56" alt="Manifest V3">
+  <img src="https://img.shields.io/badge/runs-locally-444c56" alt="Runs locally">
+  <a href="LICENSE"><img src="https://img.shields.io/badge/license-MIT-444c56" alt="MIT license"></a>
+</p>
+
+<p align="center">
+  <b>English</b> · <a href="#türkçe">Türkçe</a>
+</p>
+
+<p align="center">
+  <img src="docs/en-main.png" width="720" alt="Social Media Downloader popup with the Instagram and TikTok tabs">
+</p>
 
 ## Features
 
@@ -17,11 +33,19 @@ A lightweight Chrome extension that lets you download the Instagram and TikTok c
 - **No extra network requests:** it only reads data the page has already loaded, so it doesn't hit Instagram or TikTok APIs on its own
 - **No server, no tracking, no accounts:** everything runs locally in your browser
 - **Respects content protection:** encrypted or DRM-protected files are never downloaded; such items show a 🔒 badge in the popup
-- English and Turkish interface
+- **English and Turkish interface**
+
+## Screenshots
+
+Protected content is refused, and the popup tells you what to do when there's nothing to save yet.
+
+<p align="center">
+  <img src="docs/en-states.png" width="900" alt="Protected content refused, nothing viewed yet, and no open tab states">
+</p>
 
 ## Installation
 
-1. Download the latest `.zip` from [Releases](../../releases) and extract it (or clone this repo).
+1. Download the latest `.zip` from [Releases](../../releases/latest) and extract it (or clone this repo).
 2. Open `chrome://extensions` in Chrome.
 3. Turn on **Developer mode** (top right).
 4. Click **Load unpacked** and select the extracted folder.
@@ -64,6 +88,8 @@ The extension does not bypass encryption, DRM or any access control. If a file t
 
 It is intended for **personal use** only, such as saving your own content or content you have permission to keep. Respect creators' rights and the platforms' terms of service. You are responsible for how you use this tool.
 
+The usernames and thumbnails in the screenshots are placeholders, not real accounts or content.
+
 ## License
 
 [MIT](LICENSE)
@@ -71,6 +97,10 @@ It is intended for **personal use** only, such as saving your own content or con
 ---
 
 ## Türkçe
+
+<p align="center">
+  <img src="docs/tr-main.png" width="720" alt="Instagram ve TikTok sekmeleriyle Social Media Downloader penceresi">
+</p>
 
 Instagram ve TikTok'ta **son görüntülediğin** içerikleri (hikâye, post, reel, albüm, video) tek tıkla indirmeni sağlayan hafif bir Chrome eklentisi.
 
@@ -83,11 +113,19 @@ Instagram ve TikTok'ta **son görüntülediğin** içerikleri (hikâye, post, re
 - **Ekstra istek yok:** sadece sayfanın zaten yüklediği veriyi okur
 - **Sunucu, takip veya hesap yok:** her şey tarayıcında çalışır
 - **İçerik korumasına saygı:** şifreli ya da DRM korumalı dosyalar asla indirilmez; bu içerikler popup'ta 🔒 rozetiyle görünür
-- Türkçe ve İngilizce arayüz
+- **Türkçe ve İngilizce arayüz**
+
+### Ekran görüntüleri
+
+Korumalı içerik reddedilir; kaydedilecek bir şey yoksa eklenti ne yapman gerektiğini söyler.
+
+<p align="center">
+  <img src="docs/tr-states.png" width="900" alt="Korumalı içerik reddi, henüz içerik yok ve açık sekme yok durumları">
+</p>
 
 ### Kurulum
 
-1. [Releases](../../releases) bölümünden son `.zip` dosyasını indirip aç (ya da repoyu klonla).
+1. [Releases](../../releases/latest) bölümünden son `.zip` dosyasını indirip aç (ya da repoyu klonla).
 2. Chrome'da `chrome://extensions` adresine git.
 3. Sağ üstten **Geliştirici modu**nu aç.
 4. **Paketlenmemiş öğe yükle**'ye bas ve açtığın klasörü seç.
@@ -103,6 +141,10 @@ Instagram veya TikTok zaten açıksa o sekmeleri bir kez yenile.
 
 Dosyalar İndirilenler klasörüne `kullanıcı_tarih_id.uzantı` adıyla kaydedilir.
 
+### Nasıl çalışır
+
+Instagram ve TikTok, sen gezinirken medya adreslerini sayfaya JSON olarak gönderir. Eklenti bu yanıtları (ve sayfaya gömülü veriyi) sayfanın içinde dinler, ekranda hangi içeriğin olduğunu takip eder ve tıkladığında orijinal dosyayı doğrudan CDN'den indirir. Dosyaların görevleri için yukarıdaki tabloya bakabilirsin.
+
 ### Sorun giderme
 
 - **"Sekme hazır değil":** Instagram/TikTok sekmesini yenile.
@@ -117,3 +159,5 @@ Bu **resmi bir Meta veya TikTok ürünü değildir**. Meta Platforms, Inc., Inst
 Eklenti şifrelemeyi, DRM'i veya herhangi bir erişim kontrolünü aşmaz. Bir dosyanın şifreli ya da DRM korumalı olduğu anlaşılırsa indirme reddedilir.
 
 Yalnızca **kişisel kullanım** içindir: kendi içeriğini ya da saklama iznin olan içerikleri kaydetmek gibi. İçerik üreticilerinin haklarına ve platformların kullanım şartlarına saygı göster. Aracı nasıl kullandığından sen sorumlusun.
+
+Ekran görüntülerindeki kullanıcı adları ve küçük resimler temsilidir; gerçek hesaplara veya içeriklere ait değildir.
